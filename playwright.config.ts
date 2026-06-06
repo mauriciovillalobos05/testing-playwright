@@ -30,6 +30,17 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    video: {
+      mode: 'on',
+      size: {width: 800, height: 600},
+      show: {
+        actions: {
+          duration:500,
+          position: 'top-right',
+          fontSize:14,
+        }
+      }
+    }
   },
 
   /* Configure projects for major browsers */
